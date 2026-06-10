@@ -17,7 +17,7 @@ import eedd.ra3.hogwarts.vo.Casa;
  * 
  */
 
-public class AppHogwarts {
+public class  AppHogwarts {
 
     private ICasaDAO iCasaDAO;
 
@@ -28,7 +28,7 @@ public class AppHogwarts {
         app.consultarCasas("INICIAL");
 
         // Consulta por ID
-        app.consultarPorId(3);
+        app.consultarPorId(1);
 
         // Alta de un nuevo Casa
         app.altaCasa();
@@ -121,7 +121,7 @@ public class AppHogwarts {
         Casa casa = iCasaDAO.obtenerCasaPorID(id);
 
         if (casa != null) {
-            iCasaDAO.borrarCasa(casa);
+            iCasaDAO.borrarCasa(casaid);
             System.out.println("Casa borrada correctamente");
         } else {
             System.out.println("No existe Casa con id " + id);
